@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/empty-plugin-adapters-D9UWiqvJ.js
+//#region node_modules/@tanstack/start-server-core/dist/esm/empty-plugin-adapters.js
 var pluginSerializationAdapters = [];
 var hasPluginAdapters = false;
 //#endregion
