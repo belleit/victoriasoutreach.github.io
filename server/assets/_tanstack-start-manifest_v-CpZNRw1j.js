@@ -3,17 +3,17 @@ var tsrStartManifest = () => ({ routes: {
 	__root__: {
 		filePath: "/Users/dj/Documents/repos/victorias-outreach-center/src/routes/__root.tsx",
 		children: ["/"],
-		preloads: ["/victorias-outreach-center/assets/index-BxHcTAkE.js"],
+		preloads: ["/assets/index-BARRcHJh.js"],
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/victorias-outreach-center/assets/index-BxHcTAkE.js"
+			src: "/assets/index-BARRcHJh.js"
 		} }]
 	},
 	"/": {
 		filePath: "/Users/dj/Documents/repos/victorias-outreach-center/src/routes/index.tsx",
 		children: void 0,
-		preloads: ["/victorias-outreach-center/assets/routes-BbPnhDZI.js"]
+		preloads: ["/assets/routes-HVZUkD7C.js"]
 	}
 } });
 //#endregion

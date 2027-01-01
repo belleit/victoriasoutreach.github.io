@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { jsx, jsxs } from "react/jsx-runtime";
 import { ArrowDown, ArrowUpRight, BookOpen, Heart, Mail, MapPin, Menu, Phone, Sprout, Utensils, X } from "lucide-react";
 //#region src/routes/index.tsx?tsr-split=component
-var mealImage = { url: `/victorias-outreach-center/community-table.png` };
+var mealImage = { url: `/community-table.png` };
 var programs = [
 	{
 		icon: Utensils,

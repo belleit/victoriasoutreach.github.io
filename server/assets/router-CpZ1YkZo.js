@@ -3,7 +3,7 @@ import { HeadContent, Link, Outlet, Scripts, createFileRoute, createRootRouteWit
 import { jsx, jsxs } from "react/jsx-runtime";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 //#region src/styles.css?url
-var styles_default = "/victorias-outreach-center/assets/styles-CkzziXPS.css";
+var styles_default = "/assets/styles-CkzziXPS.css";
 //#endregion
 //#region src/lib/lovable-error-reporting.ts
 function reportLovableError(error, context = {}) {
@@ -98,7 +98,7 @@ function ErrorComponent({ error, reset }) {
 						className: "inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90",
 						children: "Try again"
 					}), /* @__PURE__ */ jsx("a", {
-						href: "/victorias-outreach-center/",
+						href: "/",
 						className: "inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent",
 						children: "Go home"
 					})]
@@ -148,7 +148,7 @@ var Route$1 = createRootRouteWithContext()({
 			},
 			{
 				rel: "icon",
-				href: `/victorias-outreach-center/favicon.svg`,
+				href: `/favicon.svg`,
 				type: "image/svg+xml"
 			}
 		]
@@ -173,7 +173,7 @@ function RootComponent() {
 }
 //#endregion
 //#region src/routes/index.tsx
-var $$splitComponentImporter = () => import("./routes-Wjdy0Opb.js");
+var $$splitComponentImporter = () => import("./routes-C-4Qm8IC.js");
 //#endregion
 //#region src/routeTree.gen.ts
 var rootRouteChildren = { IndexRoute: createFileRoute("/")({
